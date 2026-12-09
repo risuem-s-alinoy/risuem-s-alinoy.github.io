@@ -210,7 +210,10 @@ summary:focus-visible { outline: 3px solid var(--sage-deep); outline-offset: 2px
 details p { padding-bottom: 16px; color: var(--ink-soft); max-width: 62ch; }
 
 footer { border-top: 1px solid var(--line); padding-block: 28px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-size: var(--step--1); color: var(--ink-soft); }
-footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; align-content: flex-start; }
+footer .seller { display: flex; flex-direction: column; gap: 2px; }
+footer .seller b { color: var(--ink); margin-bottom: 4px; }
+footer .copy { flex-basis: 100%; }
 footer a { color: var(--ink); }
 
 @media (max-width: 800px) {
@@ -393,18 +396,28 @@ footer a { color: var(--ink); }
       <details><summary>Нужно ли платить за новые уроки?</summary><p>Нет. Вы платите один раз, а все новые уроки, которые выходят в курсе, открываются вам без доплаты.</p></details>
       <details><summary>На Boosty цена в долларах и всё на английском</summary><p>Так бывает, если включён VPN: Boosty думает, что вы за границей. Выключите VPN и откройте ссылку на курс снова — цена будет 550 ₽, оплата российской картой или по СБП.</p></details>
       <details><summary>Какие способы оплаты?</summary><p>Банковские карты и СБП. Оплата проходит на стороне Boosty.</p></details>
+      <details><summary>Можно ли вернуть деньги?</summary><p>Да. В течение 7 дней с момента оплаты вернём деньги без объяснения причин — напишите на robinzonepochta@mail.ru или в Telegram @kateiring. Подробнее — на странице <a href="refund.html">«Возврат»</a>.</p></details>
       <details><summary>Есть ли бесплатные рисунки?</summary><p>Да, короткие уроки выходят каждый день в Instagram и на YouTube. Посмотрите, подойдёт ли формат вашему ребёнку.</p></details>
     </div>
   </section>
 
-  <footer>
-    <span>Рисуем с Алиной · 2026</span>
+  <footer id="contacts">
+    <div class="seller">
+      <b>Контакты</b>
+      <span>Продавец: Семенов Роман Робертович, физическое лицо</span>
+      <span>Адрес: Республика Марий Эл, село Семеновка, улица Липовая, дом 10</span>
+      <span>Телефон: <a href="tel:+79625903917">+7 962 590-39-17</a></span>
+      <span>Почта: <a href="mailto:robinzonepochta@mail.ru">robinzonepochta@mail.ru</a></span>
+      <span>Поддержка в Telegram: <a href="https://t.me/kateiring" target="_blank" rel="noopener">@kateiring</a></span>
+    </div>
     <nav>
+      <a href="oferta.html">Договор оферты</a>
+      <a href="privacy.html">Персональные данные</a>
+      <a href="refund.html">Возврат</a>
       <a href="https://www.instagram.com/sokolova.aalina/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.youtube.com/channel/UCe90dJcetEVHRBneJ6aNHOg" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://boosty.to/darkcox" target="_blank" rel="noopener">Boosty</a>
-      <a href="https://romandarkcox-hue.github.io/alina-privacy/" target="_blank" rel="noopener">Политика конфиденциальности</a>
     </nav>
+    <span class="copy">Рисуем с Алиной · 2026</span>
   </footer>
 </div>
 </body>
